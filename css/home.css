@@ -143,6 +143,22 @@
     justify-content: center;
     gap: 20px;
 }
+.about-section {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: #f5f5f5;
+}
+
+.about-section h2 {
+    margin-bottom: 15px;
+    color: var(--main-color);
+}
+
+.about-section p {
+    max-width: 600px;
+    margin: auto;
+    line-height: 1.6;
+}
 
 .category-item {
     background-color: transparent;
